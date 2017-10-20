@@ -1,18 +1,14 @@
-#Vagrant
-
-
-##Installation
-###OS X
-
-####Homebrew
+# Vagrant
+## Installation
+### OS X
+#### Homebrew
 
     brew cask install virtualbox  (si besoin)
 
     brew cask install vagrant
 
 
-##Initialisation
-
+## Initialisation
 
     vagrant init ubuntu/trusty64   
 
@@ -23,7 +19,7 @@ Créé un projet vagrant (Vagrantfile) à partir de la box `ubuntu/trusty64`
     
     vagrant [up | reload | ??? | ???]
 
-###Lookup path
+### Lookup path
 Le fichier `Vagranfile` utilisé est le premier trouver par vagrant en "remontant les répertoire":
 
 	/home/jerome/projects/la/Vagrannile
@@ -33,14 +29,14 @@ Le fichier `Vagranfile` utilisé est le premier trouver par vagrant en "remontan
 	/Vagrannile 
 	
 	
-###Boxes
+### Boxes
 
 Les boxes contienent les OS en état de fonctionner.
 
   `vagrant box [list | add | remove]` 
   
   
-##Synced_folder
+## Synced_folder
 
 par défaut `repertoire courant = /vagrant` (`/vagrant`est à la racine de machine virtuelle. 
     
@@ -49,7 +45,7 @@ sinon:
     config.vm.synced_folder “src/”,“/server/website”
     
     
-##Forwarding Ports
+## Forwarding Ports
 Un port forwarded expose un port de la VM sur la machine hote.
 Par exemple, exposer le port `80` de la VM comme port `8080` sur la machine hote:
 
